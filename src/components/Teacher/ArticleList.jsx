@@ -12,7 +12,7 @@ const ArticleList = () => {
   const navigate = useNavigate()
   const { user, token } = useContext(AuthContext)
   const { articles, loading, error, fetchArticles, deleteArticle } = useContext(ArticleContext)
-  
+
   const [myArticles, setMyArticles] = useState([])
   const [deleteModal, setDeleteModal] = useState({ show: false, article: null })
   const [deleting, setDeleting] = useState(false)
@@ -169,7 +169,7 @@ const ArticleList = () => {
           <p>Are you sure you want to delete this article?</p>
           <h4>"{deleteModal.article?.title}"</h4>
           <p className="warning-text">⚠️ This action cannot be undone.</p>
-          
+
           <div className="modal-actions">
             <button
               className="btn btn-secondary"

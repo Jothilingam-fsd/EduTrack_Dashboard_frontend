@@ -10,7 +10,7 @@ import '../../styles/Components.css'
 const ArticleBrowser = () => {
   const navigate = useNavigate()
   const { articles, loading, error, fetchArticles } = useContext(ArticleContext)
-  
+
   const [selectedCategory, setSelectedCategory] = useState('All')
   const [searchQuery, setSearchQuery] = useState('')
   const [filteredArticles, setFilteredArticles] = useState([])

@@ -9,7 +9,7 @@ import '../../styles/Components.css'
 const ArticleForm = ({ initialData, mode = 'create' }) => {
   const navigate = useNavigate()
   const { createArticle, updateArticle } = useContext(ArticleContext)
-  
+
   const [formData, setFormData] = useState(initialData || {
     title: '',
     category: 'Science',
@@ -18,7 +18,7 @@ const ArticleForm = ({ initialData, mode = 'create' }) => {
     tags: '',
     status: 'published'
   })
-  
+
   const [errors, setErrors] = useState({})
   const [loading, setLoading] = useState(false)
 
@@ -58,7 +58,7 @@ const ArticleForm = ({ initialData, mode = 'create' }) => {
 
   const handleSubmit = async (e) => {
     e.preventDefault()
-    
+
     // Validate
     const validation = validateArticle(formData)
     if (!validation.isValid) {
@@ -195,7 +195,7 @@ const ArticleForm = ({ initialData, mode = 'create' }) => {
                       <option key={type.value} value={type.value}>{type.label}</option>
                     ))}
                   </select>
-                  
+
                   {formData.contentBlocks.length > 1 && (
                     <button
                       type="button"
